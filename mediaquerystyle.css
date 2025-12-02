@@ -1,0 +1,21 @@
+/* Default color */
+body {
+  background: lightgray;
+}
+
+
+/* Screen size upto 1024px (Mobile/Tablet) */
+@media (max-width: 1024px) {
+  body {
+    font-size: 14px;
+    background: orange;
+  }
+}
+
+/* Screen size ≥ 1025px (Laptop/Desktop) */
+@media (min-width: 1025px) {
+  body {
+    font-size: 30px;
+    background: lightblue;
+  }
+}
